@@ -1,0 +1,63 @@
+/* * {
+  height: auto;
+}
+
+.weather-container {
+    background-color: green;
+    border-radius: 30px;
+    padding: 30px;
+    margin-top: 15vh;
+}
+
+.weather-temp {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    font-size: 24px;
+}
+
+.weather-feelslike {
+   font-size: 14px;
+    margin: 0;
+}
+
+.weather-item-for-last-days.weather-item {
+    border: 3px solid;
+    transition: border-color 0.9s ease;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+    padding: 15px 5px;
+    border-radius: 20px;
+    gap:10px;
+
+    &:hover {
+      transition: margin-right 2s;
+      border-bottom: 7px solid blueviolet;
+    }
+}
+
+.slick-track {
+  display: flex !important;
+  gap: 25px;
+}
+
+.weather-item-by-date {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  &:hover {
+    border: none;
+  }
+}
+
+.weather-list-by-date {
+  margin-bottom: 50px;
+}
+
+.weather-content {
+  margin-bottom: 40px;
+} */

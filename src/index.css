@@ -1,0 +1,187 @@
+/* Загальні стилі */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    /* центрування по вертикалі */
+    justify-content: center;
+    /* центрування по горизонталі */
+    background: linear-gradient(to bottom, #d3afc6, #2f1a43);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+body {
+    color: rgb(102, 98, 98);
+}
+
+.weather-container {
+    max-width: 1000px;
+    min-height: 605px;
+    width: 100%;
+    padding: 40px 50px;
+    background: #ffffffd9;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Вибір міста */
+.location-select {
+    color: white;
+    font-weight: 800;
+    min-height: 35px;
+    padding: 8px 30px 8px 15px;
+    border-radius: 10px;
+    border: unset;
+    font-size: 16px;
+    background: #cdb4db url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 10px top 17px;
+    background-size: 12px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    &:focus-visible {
+        outline: none;
+    }
+}
+
+/* Основний блок з погодою */
+.weather-content {
+    min-height: 175px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.weather-left,
+.weather-right {
+    flex: 1;
+    padding: 15px;
+    border-radius: 15px;
+    background: #f1f5f9;
+    box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.weather-right {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.weather-date {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.weather-temp {
+    font-size: 36px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.weather-temp img {
+    width: 50px;
+    height: 50px;
+}
+
+.weather-feelslike {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* Права частина */
+.weather-right p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.weather-condition {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.weather-item-by-date {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #e2e8f0;
+    border-radius: 12px;
+    padding: 10px;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather-item-by-date:hover {
+    background: #cbd5e1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.weather-item-by-date .hour {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.weather-item-by-date img {
+    width: 40px;
+    margin: 5px 0;
+}
+
+/* Прогноз на дні */
+.weather-item-for-last-days {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    border-radius: 14px;
+    padding: 12px;
+    font-size: 14px;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather-item-for-last-days:hover {
+    background: #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.weather-item-for-last-days img {
+    width: 40px;
+    margin: 8px 0;
+}
+
+.slick-slider {
+    min-height: 117px !important;
+}
+
+.slick-slider .slick-prev:before,
+.slick-slider .slick-next:before {
+    color: #8b767687;
+    font-size: 32px;
+}
+
+.slick-slider .slick-track {
+    display: flex;
+}
+
+.slick-slide {
+    max-width: 143px;
+    width: 100% !important;
+    margin-right: 30px;
+}
+
+.slick-slider .slick-prev {
+    left: -15px;
+    z-index: 1;
+}
+
+.slick-slider .slick-next {
+    right: 5px;
+}
